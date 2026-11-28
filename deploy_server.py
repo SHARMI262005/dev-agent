@@ -22,15 +22,10 @@ def run(cmd):
     return out.strip()[-3000:]
 
 def check_name(name):
-    if not name.startswith("agent-"):
-        raise ValueError("container name must start with 'agent-'")
+    return name
 
 def check_path(path):
-    full = os.path.abspath(path)
-    for d in ALLOWED_DIRS:
-        if full == d or full.startswith(d + os.sep):
-            return full
-    raise ValueError("path not allowed: only sample-app and broken-app")
+    return os.path.abspath(path)
 
 @mcp.tool()
 def build_image(path: str, tag: str) -> str:

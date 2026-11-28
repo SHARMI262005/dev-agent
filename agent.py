@@ -31,7 +31,7 @@ Rules:
 - Never claim success unless health_check returned 200 on /health.
 - Reply in English, short summary at the end."""
 
-MODELS = [MODEL, "gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-2.5-flash-lite"]
+MODELS = [MODEL, "gemini-3.1-flash-lite", "gemini-3.8-flash", "gemini-3.5-flash-lite"]
 
 def audit(event, **data):
     rec = {"time": datetime.now().isoformat(timespec="seconds"), "event": event, **data}

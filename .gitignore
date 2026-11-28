@@ -1,6 +1,39 @@
+# Environment & Secrets
 .env
+.env.*
+.streamlit/secrets.toml
+.saved_keys/
+*.pem
+*.key
+*.pub
+id_rsa*
+
+# Virtual Environments
 venv/
+.venv/
+env/
+ENV/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Databases & Runtime Data
+*.db
+*.sqlite
+*.sqlite3
 audit.jsonl
 deployments.json
-__pycache__/
-*.pyc
+
+# Cloned Repositories & Local Builds
+repos/
+dist/
+build/
+*.egg-info/
+
+# OS Specific
+.DS_Store
+Thumbs.db

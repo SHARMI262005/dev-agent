@@ -1,6 +1,19 @@
 [theme]
-base = "dark"
-primaryColor = "#3DDC97"
-backgroundColor = "#0B0F14"
-secondaryBackgroundColor = "#111823"
-textColor = "#E6EDF3"
+base = "light"
+backgroundColor = "#f8fafc"
+secondaryBackgroundColor = "#ffffff"
+primaryColor = "#2563eb"
+textColor = "#0f172a"
+font = "sans serif"
+
+[server]
+headless = true
+port = 8501
+enableCORS = false
+enableXsrfProtection = false
+
+[browser]
+gatherUsageStats = false
+
+[runner]
+fastReruns = true

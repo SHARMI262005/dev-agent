@@ -75,3 +75,6 @@ urllib3==2.8.0
 uvicorn==0.54.0
 watchdog==6.0.0
 websockets==16.1.1
+
+paramiko>=3.4.0
+psutil>=5.9.0
