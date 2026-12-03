@@ -1,4 +1,6 @@
-# AI DevOps Agent — Autonomous Deployment Platform (Gemini + MCP + Docker + SSH + Nginx)
+# DeployAI (dev-agent) — Autonomous Cloud Deployment Platform (LLM + MCP + Docker + SSH + Nginx)
+
+> **Portfolio Case Study & Screenshots:** [View DeployAI in Sharmila's Portfolio](https://sharmi262005.github.io/Sharmi-portfolio/#project-1)
 
 An autonomous, full-lifecycle DevOps agent powered by **Google Gemini LLM** and **Model Context Protocol (MCP)**. It automates application cloning, stack inspection, containerization, multi-server SSH deployment, Nginx reverse proxy routing, real-time Prometheus/Grafana monitoring, and self-healing log diagnostics.
 
@@ -102,13 +104,13 @@ flowchart TD
 ```bash
 python -m venv venv
 venv\Scripts\activate  # Windows (or source venv/bin/activate on Linux/macOS)
-pip install -r requirements_new.txt
+pip install -r requirements.txt
 ```
 
 ### 3. Configure Environment (`.env`)
 ```env
 GEMINI_API_KEY=your_gemini_api_key_here
-GEMINI_MODEL=gemini-2.5-flash
+GEMINI_MODEL=gemini-3.1-flash-lite
 DEVOPS_DB=devops_agent.db
 PROMETHEUS_URL=http://localhost:9090
 GRAFANA_URL=http://localhost:3000
